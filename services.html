@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Prices | VIP Diamond Barber</title>
+  <meta name="description" content="VIP Diamond Barber services and prices — haircuts, skin fades, beard trims, hot-towel shaves, kids cuts and the full VIP package. Book your appointment today." />
+  <meta name="theme-color" content="#0D0D0F" />
+  <meta property="og:title" content="Services &amp; Prices | VIP Diamond Barber" />
+  <meta property="og:description" content="Haircuts, fades, beards, hot-towel shaves and the VIP package. See the full price list." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="VIP Diamond Barber home">
+        <img src="assets/logo-mark.png" alt="VIP Diamond Barber" class="brand-logo" />
+        <span class="brand-name"><b><span>VIP</span> Diamond Barber</b><small>Barber Shop · Est. 2025</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="book.html">Book</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/vip_barber_2025/" target="_blank" rel="noopener" class="nav-phone"><i class="fa-brands fa-instagram"></i> @vip_barber_2025</a>
+        <a href="book.html#quote" class="btn btn--sm">Book Now</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE DRAWER ============ -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="mobile-drawer" id="drawer" aria-label="Mobile menu">
+    <div class="drawer-head">
+      <img src="assets/logo-mark.png" alt="VIP Diamond Barber" style="height:52px" />
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav>
+      <a href="index.html">Home <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="services.html" class="active">Services <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="index.html#gallery">Gallery <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="book.html">Book <i class="fa-solid fa-chevron-right"></i></a>
+    </nav>
+    <div class="drawer-cta">
+      <a href="book.html#quote" class="btn btn--block">Book Now</a>
+      <a href="index.html" class="btn btn--ghost btn--block">Back Home</a>
+    </div>
+    <div class="drawer-contact">
+      <a href="https://www.instagram.com/vip_barber_2025/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @vip_barber_2025</a>
+      <a href="mailto:booking@vipdiamondbarber.ca"><i class="fa-solid fa-envelope"></i> booking@vipdiamondbarber.ca</a>
+      <span><i class="fa-solid fa-location-dot"></i> Ontario, Canada</span>
+    </div>
+  </aside>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs reveal"><a href="index.html">Home</a> <span>/</span> <span>Services</span></div>
+      <span class="eyebrow eyebrow--center reveal d1" style="margin-top:14px">The Menu</span>
+      <h1 class="reveal d1">Services &amp; <span class="text-gold">Prices</span></h1>
+      <p class="reveal d2">Precision grooming for every look. Prices are a guide — final pricing may vary with hair length and style. Book online or walk in.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRICE LIST ============ -->
+  <section class="section" style="padding-top:20px">
+    <div class="container">
+      <div class="price-wrap">
+        <div class="price-cat reveal d1">
+          <h3><i class="fa-solid fa-scissors"></i> Haircuts</h3>
+          <div class="price-row"><span class="nm">Signature Haircut<small>Consultation, cut &amp; style</small></span><span class="dots"></span><span class="pr">$35</span></div>
+          <div class="price-row"><span class="nm">Skin Fade<small>Blade-sharp, blended fade</small></span><span class="dots"></span><span class="pr">$40</span></div>
+          <div class="price-row"><span class="nm">Haircut &amp; Beard<small>Cut plus beard shape-up</small></span><span class="dots"></span><span class="pr">$50</span></div>
+          <div class="price-row"><span class="nm">Kids Cut<small>Under 12</small></span><span class="dots"></span><span class="pr">$25</span></div>
+          <div class="price-row"><span class="nm">Senior Cut<small>65+</small></span><span class="dots"></span><span class="pr">$25</span></div>
+        </div>
+
+        <div class="price-cat reveal d2">
+          <h3><i class="fa-solid fa-spray-can-sparkles"></i> Beard &amp; Shave</h3>
+          <div class="price-row"><span class="nm">Beard Trim &amp; Shape<small>Lined &amp; conditioned</small></span><span class="dots"></span><span class="pr">$20</span></div>
+          <div class="price-row"><span class="nm">Hot Towel Shave<small>Classic straight-razor</small></span><span class="dots"></span><span class="pr">$35</span></div>
+          <div class="price-row"><span class="nm">Lineup / Edge-up<small>Sharp clean edges</small></span><span class="dots"></span><span class="pr">$15</span></div>
+        </div>
+
+        <div class="price-cat reveal d1">
+          <h3><i class="fa-solid fa-crown"></i> Packages</h3>
+          <div class="price-row"><span class="nm">VIP Package<small>Cut + beard + hot-towel finish</small></span><span class="dots"></span><span class="pr">$65</span></div>
+          <div class="price-row"><span class="nm">Father &amp; Son<small>Two cuts, one great visit</small></span><span class="dots"></span><span class="pr">$55</span></div>
+        </div>
+
+        <div class="price-cat reveal d2">
+          <h3><i class="fa-solid fa-plus"></i> Add-ons</h3>
+          <div class="price-row"><span class="nm">Grey Blending</span><span class="dots"></span><span class="pr">$15</span></div>
+          <div class="price-row"><span class="nm">Hair Wash &amp; Style</span><span class="dots"></span><span class="pr">$10</span></div>
+          <div class="price-row"><span class="nm">Eyebrow Tidy</span><span class="dots"></span><span class="pr">$8</span></div>
+        </div>
+      </div>
+
+      <div class="center" style="margin-top:44px"><a href="book.html#quote" class="btn btn--lg reveal"><i class="fa-solid fa-calendar-check"></i> Book Your Service</a></div>
+    </div>
+  </section>
+
+  <!-- ============ THE EXPERIENCE ============ -->
+  <section class="section section--alt">
+    <div class="container center">
+      <span class="eyebrow eyebrow--center reveal">Every Visit Includes</span>
+      <h2 class="section-title reveal d1">The VIP <em>experience</em></h2>
+      <p class="section-lead reveal d2">It's the little things that make a great cut a VIP one.</p>
+    </div>
+    <div class="container">
+      <div class="feat-grid">
+        <div class="feat-card reveal d1"><div class="ic"><i class="fa-solid fa-comments"></i></div><h3>Consultation</h3><p>We talk through your look before a single clipper touches your hair.</p></div>
+        <div class="feat-card reveal d2"><div class="ic"><i class="fa-solid fa-scissors"></i></div><h3>Precision Cut</h3><p>Clean lines, seamless blends and a finish that lasts.</p></div>
+        <div class="feat-card reveal d3"><div class="ic"><i class="fa-solid fa-hot-tub-person"></i></div><h3>Hot-Towel Finish</h3><p>A warm towel and styling to send you out feeling brand new.</p></div>
+        <div class="feat-card reveal d4"><div class="ic"><i class="fa-solid fa-comment-dots"></i></div><h3>Style Advice</h3><p>Product tips and pointers to keep your cut sharp at home.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal-scale">
+        <h2>Found your <em>look?</em></h2>
+        <p>Lock in your chair — book online in seconds or walk in and we'll take care of you.</p>
+        <div class="hero-ctas">
+          <a href="book.html#quote" class="btn btn--lg"><i class="fa-solid fa-scissors"></i> Book Now</a>
+          <a href="https://www.instagram.com/vip_barber_2025/" target="_blank" rel="noopener" class="btn btn--ghost btn--lg"><i class="fa-brands fa-instagram"></i> See Our Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo-mark.png" alt="VIP Diamond Barber" class="brand-logo-f" />
+          <p>A premium barbershop where every cut is VIP. Sharp fades, precise beards and classic hot-towel shaves in Ontario, Canada.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/vip_barber_2025/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:booking@vipdiamondbarber.ca" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="index.html#gallery">Gallery</a><a href="book.html">Book</a></div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <div class="footer-links"><a href="services.html">Signature Cut</a><a href="services.html">Skin Fade</a><a href="services.html">Beard &amp; Shave</a><a href="services.html">VIP Package</a></div>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <div class="footer-contact">
+            <span><i class="fa-solid fa-location-dot"></i> Ontario, Canada</span>
+            <a href="mailto:booking@vipdiamondbarber.ca"><i class="fa-solid fa-envelope"></i> booking@vipdiamondbarber.ca</a>
+            <a href="https://www.instagram.com/vip_barber_2025/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @vip_barber_2025</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> VIP Diamond Barber. All rights reserved.</span>
+        <span>Fades · Beards · Hot Towel Shaves</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="book.html#quote" class="fab-cta" aria-label="Book now"><i class="fa-solid fa-scissors"></i><span>Book Now</span></a>
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

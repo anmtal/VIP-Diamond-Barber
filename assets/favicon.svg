@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5D06A"/><stop offset="1" stop-color="#B8860B"/>
+    </linearGradient>
+    <clipPath id="pole"><rect x="26" y="16" width="12" height="32" rx="6"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0D0D0F"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <!-- pole body -->
+  <rect x="26" y="16" width="12" height="32" rx="6" fill="#F3ECDB"/>
+  <g clip-path="url(#pole)">
+    <g stroke-width="5">
+      <line x1="18" y1="16" x2="46" y2="-4" stroke="#C0392B"/>
+      <line x1="18" y1="28" x2="46" y2="8" stroke="#2B5DA8"/>
+      <line x1="18" y1="40" x2="46" y2="20" stroke="#C0392B"/>
+      <line x1="18" y1="52" x2="46" y2="32" stroke="#2B5DA8"/>
+      <line x1="18" y1="64" x2="46" y2="44" stroke="#C0392B"/>
+    </g>
+  </g>
+  <!-- gold caps -->
+  <rect x="24" y="13" width="16" height="6" rx="3" fill="url(#gold)"/>
+  <rect x="24" y="45" width="16" height="6" rx="3" fill="url(#gold)"/>
+</svg>
